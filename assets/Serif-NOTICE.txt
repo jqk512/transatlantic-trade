@@ -1,0 +1,4 @@
+Derived from the user-provided Source Han Serif SC 1.001 (Regular / SemiBold / Heavy).
+Copyright © 2017 Adobe Systems Incorporated. Original reserved font name: Source.
+These renamed web subsets are distributed under the SIL Open Font License 1.1; see Serif-OFL.txt.
+The text subset covers this site; the full subset covers common Chinese characters for later edits.
